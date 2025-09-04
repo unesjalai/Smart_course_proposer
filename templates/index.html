@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اوکست - تحلیلگر هوشمند محتوای آکادمیک</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='css/styles.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="{{ url_for('static', path='logo/4c59a3ff-bdac-45d6-a492-1a730437f9ab.png') }}" alt="Okst Logo" class="logo-large">
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link">خانه</a>
+                <a href="#features" class="nav-link">امکانات</a>
+                <a href="#courses" class="nav-link">دوره‌ها</a>
+                <a href="#analyzer" class="nav-link">تحلیلگر</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">طراحی دوره با قدرت هوش مصنوعی برای برتری تحصیلی</h1>
+                <p class="hero-subtitle">محتوای آکادمیک خود را با فناوری پیشرفته هوش مصنوعی به دوره‌های جامع و جذاب تبدیل کنید</p>
+                <div class="hero-buttons">
+                    <a href="#analyzer" class="cta-button primary">شروع تحلیل</a>
+                    <a href="#features" class="cta-button secondary">بیشتر بدانید</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-illustration">
+                    <svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="50" y="50" width="300" height="200" rx="10" fill="#667eea" opacity="0.1"/>
+                        <rect x="70" y="70" width="260" height="160" rx="5" fill="white" stroke="#667eea" stroke-width="2"/>
+                        <circle cx="100" cy="100" r="15" fill="#28a745"/>
+                        <circle cx="130" cy="100" r="15" fill="#dc3545"/>
+                        <circle cx="160" cy="100" r="15" fill="#ffc107"/>
+                        <text x="200" y="110" font-family="Arial" font-size="14" fill="#333">AI Analysis</text>
+                        <rect x="80" y="140" width="80" height="4" fill="#e9ecef"/>
+                        <rect x="80" y="160" width="120" height="4" fill="#e9ecef"/>
+                        <rect x="80" y="180" width="100" height="4" fill="#e9ecef"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Importance Section -->
+    <section id="importance" class="importance">
+        <div class="container">
+            <div class="section-header">
+                <h2>چرا طراحی دوره با قدرت هوش مصنوعی مهم است</h2>
+                <p>انقلاب در آموزش از طریق تحلیل هوشمند محتوا و تولید دوره</p>
+            </div>
+            <div class="importance-grid">
+                <div class="importance-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <h3>تحلیل هوشمند</h3>
+                    <p>هوش مصنوعی ما محتوای آکادمیک را به طور عمیق تحلیل کرده و مفاهیم کلیدی، اهداف یادگیری و ساختار بهینه دوره را شناسایی می‌کند.</p>
+                </div>
+                <div class="importance-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                    </div>
+                    <h3>دوره‌های جامع</h3>
+                    <p>طرح کلی کامل دوره‌ها را با ماژول‌ها، فعالیت‌های یادگیری، ارزیابی‌ها و مواد تدریس تولید کنید.</p>
+                </div>
+                <div class="importance-card">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3>بهره‌وری زمانی</h3>
+                    <p>زمان توسعه دوره را از ماه‌ها به دقیقه‌ها کاهش دهید در حالی که rigour و کیفیت آکادمیک را حفظ کنید.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>قابلیت‌های سیستم</h2>
+                <p>امکانات پیشرفته مبتنی بر فناوری هوش مصنوعی پیشرفته</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                        </svg>
+                    </div>
+                    <h3>تحلیل اسناد</h3>
+                    <p>اسناد PDF و Word را پردازش کنید تا محتوای آکادمیک استخراج شود و اهداف یادگیری کلیدی شناسایی شوند.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
+                        </svg>
+                    </div>
+                    <h3>تولید دوره</h3>
+                    <p>ساختارهای جامع دوره را به طور خودکار با ماژول‌ها، موضوعات و فعالیت‌های یادگیری تولید کنید.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <h3>پیگیری پیشرفت</h3>
+                    <p>پیشرفت تحلیل را به صورت زمان واقعی با به‌روزرسانی‌های وضعیت دقیق و نشانگرهای تکمیل نظارت کنید.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                        </svg>
+                    </div>
+                    <h3>گزینه‌های خروجی</h3>
+                    <p>نتایج تحلیل را در چندین فرمت از جمله صفحات گسترده Excel و فایل‌های CSV صادر کنید.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                        </svg>
+                    </div>
+                    <h3>پیشنهادات تدریس</h3>
+                    <p>پیشنهادات شخصی‌سازی شده برای دوره‌هایی که می‌توانید بر اساس تخصص آکادمیک خود تدریس کنید دریافت کنید.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                    </div>
+                    <h3>تحلیل پروپوزال</h3>
+                    <p>پروپوزال‌های پژوهشی را تحلیل کنید تا دوره‌ها و برنامه‌های مورد نیاز برای تکمیل موفق پیشنهاد شوند.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Showcase Section -->
+    <section id="courses" class="courses-showcase">
+        <div class="container">
+            <div class="section-header">
+                <h2>آخرین دوره‌های طراحی شده</h2>
+                <p>برخی از دوره‌هایی که توسط سیستم هوش مصنوعی ما تولید شده‌اند را بررسی کنید</p>
+            </div>
+            <div class="courses-grid" id="coursesGrid">
+                <!-- Courses will be dynamically loaded here -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="course-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>روش‌های پیشرفته پژوهش</h3>
+                        <p>دوره جامع در مورد روش‌شناسی‌های مدرن پژوهش و تکنیک‌های تحلیل داده‌ها.</p>
+                        <div class="course-meta">
+                            <span class="course-level">سطح کارشناسی ارشد</span>
+                            <span class="course-duration">۱۲ هفته</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="course-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>مبانی علوم داده</h3>
+                        <p>معرفی مفاهیم علوم داده، ابزارها و کاربردهای عملی در پژوهش.</p>
+                        <div class="course-meta">
+                            <span class="course-level">سطح کارشناسی</span>
+                            <span class="course-duration">۸ هفته</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="course-placeholder">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="course-content">
+                        <h3>برتری نگارش آکادمیک</h3>
+                        <p>هنر نگارش آکادمیک را با تمرکز بر ساختار، سبک و ارتباطات علمی تسلط پیدا کنید.</p>
+                        <div class="course-meta">
+                            <span class="course-level">همه سطوح</span>
+                            <span class="course-duration">۱۰ هفته</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analyzer Section -->
+    <section id="analyzer" class="analyzer-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>تحلیلگر محتوای آکادمیک</h2>
+                <p>پایان‌نامه، مقاله یا پروپوزال خود را بارگذاری کنید و پیشنهادات دوره‌های مبتنی بر هوش مصنوعی دریافت کنید</p>
+            </div>
+
+            <div class="analyzer-container">
+                <header class="analyzer-header">
+                    <h1>Academic Content Analysis System</h1>
+                    <p id="headerDescription">Upload your thesis, article, or proposal and receive course and program recommendations</p>
+                </header>
+
+                <!-- Main Analysis Buttons -->
+                <div class="main-buttons">
+                    <button class="main-button teaching-button" id="teachingBtn">
+                        <div class="button-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 14l9-5-9-5-9 5 9 5z"></path>
+                                <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path>
+                                <path d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"></path>
+                            </svg>
+                        </div>
+                        <div class="button-content">
+                            <h3>پیشنهادات هوشمند تدریس</h3>
+                            <p>محتوای آکادمیک را تحلیل کنید تا دوره‌های قابل تدریس پیشنهاد شوند</p>
+                        </div>
+                    </button>
+
+                    <button class="main-button course-button" id="courseBtn">
+                        <div class="button-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                            </svg>
+                        </div>
+                        <div class="button-content">
+                            <h3>پیشنهادات هوشمند دوره</h3>
+                            <p>پروپوزال‌ها را تحلیل کنید تا دوره‌های مورد نیاز پیشنهاد شوند</p>
+                        </div>
+                    </button>
+                </div>
+
+                <!-- Sub-options for Teaching -->
+                <div class="sub-options" id="teachingOptions" style="display: none;">
+                    <h3>نوع تحلیل تدریس را انتخاب کنید:</h3>
+                    <div class="option-buttons">
+                        <button class="option-button" data-type="teaching">
+                            <h4>دوره‌هایی که می‌توانم تدریس کنم</h4>
+                            <p>دوره‌های قابل تدریس را بر اساس محتوای آکادمیک پیشنهاد دهید</p>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sub-options for Course -->
+                <div class="sub-options" id="courseOptions" style="display: none;">
+                    <h3>نوع تحلیل دوره را انتخاب کنید:</h3>
+                    <div class="option-buttons">
+                        <button class="option-button" data-type="courses">
+                            <h4>دوره‌هایی برای موفقیت پروپوزال</h4>
+                            <p>دوره‌های مورد نیاز برای تکمیل پروپوزال را پیشنهاد دهید</p>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Back Button -->
+                <div class="back-section" id="backSection" style="display: none;">
+                    <button class="back-button" id="backBtn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 18l-6-6 6-6"></path>
+                        </svg>
+                        بازگشت به منوی اصلی
+                    </button>
+                </div>
+
+                <main class="analyzer-main">
+                    <div class="upload-section">
+                        <div class="upload-area" id="uploadArea">
+                            <div class="upload-content">
+                                <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14,2 14,8 20,8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    <polyline points="10,9 9,9 8,9"></polyline>
+                                </svg>
+                                <h3>فایل PDF یا Word خود را اینجا بکشید و رها کنید</h3>
+                                <p>پشتیبانی از فایل‌های PDF و Word (.docx) (حداکثر ۵۰ مگابایت)</p>
+                                <input type="file" id="fileInput" accept=".pdf,.docx" hidden>
+                                <button class="upload-btn" id="uploadBtn">انتخاب فایل</button>
+                            </div>
+                        </div>
+
+                        <div class="file-info" id="fileInfo" style="display: none;">
+                            <div class="file-details">
+                                <span class="file-name" id="fileName"></span>
+                                <span class="file-size" id="fileSize"></span>
+                            </div>
+                            <button class="analyze-btn" id="analyzeBtn">شروع تحلیل</button>
+                        </div>
+                    </div>
+
+                    <div class="progress-section" id="progressSection" style="display: none;">
+                        <div class="progress-container">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progressFill"></div>
+                            </div>
+                            <p class="progress-text" id="progressText">در حال پردازش...</p>
+                        </div>
+                    </div>
+
+                    <div class="results-section" id="resultsSection" style="display: none;">
+                        <h2>نتایج تحلیل</h2>
+                        <div class="results-content" id="resultsContent"></div>
+
+                        <div class="download-buttons">
+                            <a href="#" class="download-btn excel-btn" id="excelDownload">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14,2 14,8 20,8"></polyline>
+                                </svg>
+                                دانلود فایل Excel
+                            </a>
+                            <a href="#" class="download-btn csv-btn" id="csvDownload">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14,2 14,8 20,8"></polyline>
+                                </svg>
+                                دانلود فایل CSV
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="error-section" id="errorSection" style="display: none;">
+                        <div class="error-message" id="errorMessage"></div>
+                        <button class="retry-btn" id="retryBtn">تلاش دوباره</button>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="{{ url_for('static', path='logo/4c59a3ff-bdac-45d6-a492-1a730437f9ab.png') }}" alt="Okst Logo" class="footer-logo-large">
+                </div>
+                <div class="footer-links">
+                    <a href="#home">خانه</a>
+                    <a href="#features">امکانات</a>
+                    <a href="#courses">دوره‌ها</a>
+                    <a href="#analyzer">تحلیلگر</a>
+                </div>
+                <div class="footer-info">
+                    <p>© ۱۴۰۳ اوکست. سیستم تحلیل محتوای آکادمیک مبتنی بر هوش مصنوعی.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', path='js/app.js') }}"></script>
+</body>
+</html>

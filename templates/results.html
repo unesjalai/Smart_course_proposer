@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نتایج تحلیل - سیستم تحلیل محتوای آکادمیک</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='css/styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>نتایج تحلیل محتوای آکادمیک</h1>
+            <a href="/" class="back-btn">← بازگشت به صفحه اصلی</a>
+        </header>
+
+        <main>
+            <div class="results-section">
+                <div class="analysis-summary">
+                    <h2>خلاصه تحلیل</h2>
+                    <div id="analysisSummary">
+                        <!-- Analysis summary will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <div class="detailed-results">
+                    <h2>جزئیات نتایج</h2>
+
+                    <div class="results-tabs">
+                        <button class="tab-btn active" data-tab="courses">دوره‌های پیشنهادی</button>
+                        <button class="tab-btn" data-tab="programs">برنامه‌های پیشنهادی</button>
+                        <button class="tab-btn" data-tab="insights">بینش‌های اضافی</button>
+                    </div>
+
+                    <div class="tab-content">
+                        <div id="coursesTab" class="tab-pane active">
+                            <div id="coursesContent">
+                                <!-- Courses content will be populated here -->
+                            </div>
+                        </div>
+
+                        <div id="programsTab" class="tab-pane">
+                            <div id="programsContent">
+                                <!-- Programs content will be populated here -->
+                            </div>
+                        </div>
+
+                        <div id="insightsTab" class="tab-pane">
+                            <div id="insightsContent">
+                                <!-- Insights content will be populated here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="download-section">
+                    <h3>دانلود نتایج</h3>
+                    <div class="download-buttons">
+                        <a href="/download/{{ analysis_id }}/excel" class="download-btn excel-btn" target="_blank">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14,2 14,8 20,8"></polyline>
+                            </svg>
+                            دانلود فایل Excel
+                        </a>
+                        <a href="/download/{{ analysis_id }}/csv" class="download-btn csv-btn" target="_blank">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14,2 14,8 20,8"></polyline>
+                            </svg>
+                            دانلود فایل CSV
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>سیستم تحلیل محتوای آکادمیک با استفاده از مدل‌های زبانی محلی</p>
+        </footer>
+    </div>
+
+    <script>
+        // Load analysis results when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            loadAnalysisResults();
+        });
+
+        function loadAnalysisResults() {
+            // This would typically fetch results from the server
+            // For now, show a placeholder
+            document.getElementById('analysisSummary').innerHTML = `
+                <p>نتایج تحلیل برای شناسه: {{ analysis_id }}</p>
+                <p>برای مشاهده نتایج کامل، لطفاً از لینک‌های دانلود استفاده کنید.</p>
+            `;
+        }
+    </script>
+</body>
+</html>

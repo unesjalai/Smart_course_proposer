@@ -1,0 +1,1 @@
+# Academic Content Analyzer - FastAPI Application
