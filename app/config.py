@@ -63,7 +63,7 @@ def get_default_settings() -> Dict[str, Any]:
 SETTINGS = load_settings()
 
 # LLM Provider settings - check environment variables first
-LLM_PROVIDER = os.environ.get("LLM_PROVIDER", SETTINGS.get("llm_provider", "lm_studio"))
+LLM_PROVIDER = os.environ.get("LLM_PROVIDER", SETTINGS.get("llm_provider", "gemini"))
 
 # LM Studio settings - environment variables take precedence
 LM_STUDIO_CONFIG = SETTINGS.get("lm_studio", {})
