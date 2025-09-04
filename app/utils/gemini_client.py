@@ -18,8 +18,8 @@ def analyze_content_with_gemini(content: str, filename: str, analysis_type: str 
     Returns:
         Dictionary containing analysis results with course and program suggestions
     """
-    if not GEMINI_API_KEY or GEMINI_API_KEY == "YOUR_GEMINI_API_KEY_HERE":
-        raise Exception("Gemini API key not configured. Please set your API key in settings.json")
+    if not GEMINI_API_KEY or GEMINI_API_KEY == "YOUR_GEMINI_API_KEY_HERE" or GEMINI_API_KEY == "":
+        raise Exception("Gemini API key not configured. Please set GEMINI_API_KEY environment variable")
 
     try:
         # Configure Gemini API
@@ -61,7 +61,7 @@ def analyze_content_with_gemini(content: str, filename: str, analysis_type: str 
     except Exception as e:
         error_msg = f"خطا در اتصال به Gemini API: {str(e)}"
         if "API_KEY" in str(e):
-            error_msg += "\n\nراه حل: کلید API Gemini را در فایل settings.json تنظیم کنید"
+            error_msg += "\n\nراه حل: متغیر محیطی GEMINI_API_KEY را تنظیم کنید"
         raise Exception(error_msg)
 
 def create_proposal_analysis_prompt_gemini(content: str) -> str:
